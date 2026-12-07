@@ -31,7 +31,7 @@ Web API built with Node.js & Express; serves JSON data for artists, galleries, a
 | `GET` | `/api/painting/year/:min/:max` | Return paintings made between `:min` and `:max`. |
 | `GET` | `/api/painting/title/:text` | Search for paintings where title contains `:text` (case insensitive). |
 | `GET` | `/api/artists` | Return JSON for all artists. |
-| `GET` | `/api/artists/:country` | Sarch for artists from `:country` (case insensitive). |
+| `GET` | `/api/artists/:country` | Search for artists from `:country` (case insensitive). |
 | `GET` | `/api/artists/year/:country/:min/:max` | Search for artists from `:country` born between `:min` and `:max` (case insensitive). |
 | `GET` | `/api/galleries` | Return JSON for all galleries. |
 | `GET` | `/api/galleries/:country` | Search for galleries located in `:country` (case insensitive). |
