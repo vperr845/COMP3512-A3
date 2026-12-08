@@ -22,19 +22,19 @@ Web API built with Node.js & Express; serves JSON data for artists, galleries, a
 
 ## (API) Endpoints
 
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `GET` | `/api/paintings` | Return JSON for all paintings. |
-| `GET` | `/api/painting/:id` | Return one painting matching `paintingID`. |
-| `GET` | `/api/painting/gallery/:id` | Return all paintings in `galleryID`. |
-| `GET` | `/api/painting/artist/:id` | Return paintings made by `artistID`. |
-| `GET` | `/api/painting/year/:min/:max` | Return paintings made between `:min` and `:max`. |
-| `GET` | `/api/painting/title/:text` | Search for paintings where title contains `:text` (case insensitive). |
-| `GET` | `/api/artists` | Return JSON for all artists. |
-| `GET` | `/api/artists/:country` | Search for artists from `:country` (case insensitive). |
-| `GET` | `/api/artists/year/:country/:min/:max` | Search for artists from `:country` born between `:min` and `:max` (case insensitive). |
-| `GET` | `/api/galleries` | Return JSON for all galleries. |
-| `GET` | `/api/galleries/:country` | Search for galleries located in `:country` (case insensitive). |
+| # | Method | Endpoint | Description |
+| :--- | :--- | :--- | :--- |
+| 1. | `GET` | `/api/paintings` | Return JSON for all paintings. |
+| 2. | `GET` | `/api/painting/:id` | Return one painting matching `paintingID`. |
+| 3. | `GET` | `/api/painting/gallery/:id` | Return all paintings in `galleryID`. |
+| 4. | `GET` | `/api/painting/artist/:id` | Return paintings made by `artistID`. |
+| 5. | `GET` | `/api/painting/year/:min/:max` | Return paintings made between `:min` and `:max`. |
+| 6. | `GET` | `/api/painting/title/:text` | Search for paintings where title contains `:text` (case insensitive). |
+| 7. | `GET` | `/api/artists` | Return JSON for all artists. |
+| 8. | `GET` | `/api/artists/:country` | Search for artists from `:country` (case insensitive). |
+| 9. | `GET` | `/api/artists/year/:country/:min/:max` | Search for artists from `:country` born between `:min` and `:max` (case insensitive). |
+| 10. | `GET` | `/api/galleries` | Return JSON for all galleries. |
+| 11. | `GET` | `/api/galleries/:country` | Search for galleries located in `:country` (case insensitive). |
 
 ## Endpoint Testing
 
